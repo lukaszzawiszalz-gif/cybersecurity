@@ -13,9 +13,9 @@ This project focuses on building an asset inventory for a home-office network an
 ---
 
 ## Repository Files
-* `completed-home-asset-inventory.xlsx` – Completed and refined asset inventory spreadsheet with sensitivity classifications and notes.
-* `activity-template-home-asset-inventory.xlsx` – Original blank asset inventory template.
 * `activity-instructions.docx` – Official task instructions and scenario overview.
+* `activity-template-home-asset-inventory.xlsx` – Original blank asset inventory template.
+* `completed-home-asset-inventory.xlsx` – Completed and refined asset inventory spreadsheet with sensitivity classifications and notes.
 
 ---
 
